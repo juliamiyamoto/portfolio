@@ -25,6 +25,18 @@ window.PROJECTS = [
     category: ["Software", "Physical Computing", "Branding", "Product Design"],
   },
   {
+    title: "Everybody In",
+    date: "Fall 2026",
+    summary:
+      "A web guide to universal design for students, designers, and developers, made as my Universal Design final project. Three sections cover why inclusive design matters, what universal design is, and how to build and test accessible sites. The site follows its own advice with semantic landmarks and a skip link.",
+    tags: ["Universal Design", "Accessibility", "WCAG", "HTML / CSS"],
+    category: "Software",
+    image: "images/everybody-in.jpg",
+    alt: "Everybody In home page with lime text on a dark header and an About This Guide introduction on cream.",
+    link: "https://juliamiyamoto.github.io/universal-design/final-project/index.html",
+    code: "https://github.com/juliamiyamoto/universal-design/tree/main/final-project",
+  },
+  {
     title: "Plate",
     date: "October 2026",
     summary:
